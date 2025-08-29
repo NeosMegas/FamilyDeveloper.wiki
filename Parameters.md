@@ -100,7 +100,7 @@ NewParameter;FamilyType(OST_Entourage);t;PG_IVALID;FamilyName:FamilyType
   </tbody>
 </table>
 
-### Для задания формулы существующему параметру:
+### Для задания/изменения формулы существующего параметру:
 <table>
   <thead>
     <tr>
@@ -132,6 +132,44 @@ NewParameter;FamilyType(OST_Entourage);t;PG_IVALID;FamilyName:FamilyType
       
 ```
 NewParameter == 1 + 2
+```
+</td>
+    </tr>
+  </tbody>
+</table>
+
+### Для удаления формулы существующего параметру:
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Синтаксис:</th>
+      <th scope="col">Имя параметра</th>
+      <th scope="col">==</th>
+      <th scope="col">Формула</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Обязательное поле:</td>
+      <td>Да</td>
+      <td>Да</td>
+      <td>Да</td>
+    </tr>
+    <tr>
+      <td colspan="4"><em>Пример изменения формулы</em></td>
+    </tr>
+    <tr>
+      <td>Пример значений полей:</td>
+      <td>NewParameter</td>
+      <td>==</td>
+      <td>(пустое значение)</td>
+    </tr>
+    <tr>
+      <td>Пример записи:</td>
+      <td colspan="3">
+      
+```
+NewParameter == 
 ```
 </td>
     </tr>
